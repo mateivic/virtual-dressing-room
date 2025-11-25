@@ -1,0 +1,16 @@
+// .vscode/launch.json
+
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Attach to Next.js Server",
+        "type": "node",
+        "request": "attach",
+        "port": 9229, // Standardni port koji koristi --inspect
+        "skipFiles": ["<node_internals>/**"],
+        "outFiles": ["${workspaceFolder}/.next/server/**/*.js"] // Pomaže debageru da nađe originalni kod
+      }
+      // Opciono dodajte konfiguraciju za klijentsku stranu ispod (vidi korak 3)
+    ]
+  }
